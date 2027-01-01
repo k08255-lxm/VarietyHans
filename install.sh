@@ -11,7 +11,7 @@ RECOMPILE=0
 
 usage() {
     cat <<'EOF'
-Variety 简体中文汉化安装脚本（适用于 Linux Mint / Ubuntu / Debian）
+Variety 简体中文汉化安装脚本（适用于 Linux Mint / Ubuntu / Debian 及主流 Linux 发行版）
 
 用法:
   ./install.sh [选项]
